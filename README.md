@@ -1,7 +1,3 @@
-# Lab 04 - Tạo phong cách cho trang web với CSS
-
-Repository lưu trữ **portfolio cá nhân** và **13 bài thực hành CSS cơ bản** trong môn Phát triển ứng dụng Web.
-
 [![Portfolio](https://img.shields.io/badge/Portfolio-Xem_trang_web-2563eb?style=for-the-badge&logo=github)](https://yeninhidinh.github.io/CSS-CoBan/)
 [![Môn học](https://img.shields.io/badge/Môn_học-CSS_Cơ_bản-7c3aed?style=for-the-badge)](#)
 [![Lab](https://img.shields.io/badge/Lab-04-16a34a?style=for-the-badge)](#danh-sách-bài-thực-hành)
